@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+  <form th:action="@{/dishes/update}" th:object="${dish}" method="post">
+    <input type="hidden" th:field="*{id}" />
+    <input type="text" th:field="*{name}" required/>
+    <input type="number" th:field="*{price}" />
+    <input type="checkbox" th:field="*{available}" />
+
+    <button type="submit">Luu</button>
+    <a th:href="@{/dish}">HUy</a>
+  </form>
+</body>
+</html>
